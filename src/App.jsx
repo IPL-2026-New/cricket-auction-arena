@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import { GLOBAL_STYLES } from "./lib/theme.js";
 import { PLAYERS as INITIAL_PLAYERS, TEAMS as INITIAL_TEAMS } from "./lib/api.js";
 
@@ -94,6 +95,7 @@ export default function App() {
           onLogout={handleLogout}
         />
       )}
+      <SpeedInsights />
     </>
   );
 }
